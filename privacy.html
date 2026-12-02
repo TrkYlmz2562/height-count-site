@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - Height Count</title>
-<meta name="description" content="Your photos and measurements stay on your phone. Height Count sends only anonymous usage counts, which you can turn off.">
+<meta name="description" content="Your photos and measurements stay on your phone. Height Count sends usage analytics only if you allow it, and you can turn it off.">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,14 +15,27 @@
 </div></header>
 <main class="wrap">
 <h1>Height Count Privacy Policy</h1>
-<p>Effective date: 25 November 2026</p>
-<p>Height Count ("the app") helps parents keep a record of how their child is growing, using photos taken against a wall with two reference marks. This policy explains what the app does with your information. The short version: your photos and measurements never leave your phone, and the app sends only anonymous usage counts that you can switch off.</p>
+<p>Effective date: 2 December 2026 (applies from version 1.3; earlier versions send no usage data)</p>
+<p>Height Count ("the app") helps parents keep a record of how their child is growing, using photos taken against a wall with two reference marks. This policy explains what the app does with your information. The short version: your photos, your child's details and your measurements never leave your phone. If you allow it, the app sends simple usage events (which screens and steps are used) to our analytics service, and you can switch that off at any time.</p>
 <h2>What we collect</h2>
-<p>Your photos, measurements, your child's name and birth date never leave your phone. We do not collect them.</p>
-<p>The app does send anonymous usage counts to a server run by the developer (hosted on Cloudflare) when certain steps happen: first app launch, opening the app (once a day), adding the first child, starting a measurement, saving a measurement, seeing the purchase screen, completing a purchase, and coming back 1, 7, 14 and 30 days after installation. Each request contains only four things: the name of the event, the app version, the app language, and the platform (iOS or Android).</p>
-<p>There is no device ID, no user ID, and no advertising ID. We do not store your IP address; it is used only for a moment to limit abuse. The server keeps only daily totals per event, which cannot be linked to any individual.</p>
-<p>You can turn this off at any time in Settings ("Share anonymous usage counts", on by default). When it is off, nothing is sent.</p>
-<p>The app has no accounts, no sign-in, no advertising, no tracking, and no third-party analytics SDKs.</p>
+<p>Your photos, measurements, and your child's name, birth date, age and height never leave your phone. We do not collect them, and none of them is ever part of a usage event.</p>
+<h3>Usage analytics (only if you allow it)</h3>
+<p>The first time you open the app it asks whether you want to help improve Height Count. If you say yes, the app sends product analytics to PostHog, an analytics service that processes the data on our behalf. We use PostHog's EU cloud, so the data is stored in the European Union. If you say no, nothing is sent, and events recorded before you answered are discarded. Analytics is sent only from the phone app, never from a browser or during development.</p>
+<p>What a usage event contains:</p>
+<ul>
+<li>The name of a screen or step, for example "photo taken", "measurement saved" or "purchase screen opened".</li>
+<li>Simple counts, such as how many measurements a child has (a number only).</li>
+<li>The app version, the app language and the platform (iOS or Android).</li>
+<li>Basic information that PostHog adds automatically: operating system and version, web view (browser engine) version, screen and viewport size, time zone, language and device type (for example mobile). The device model is not sent, and neither is the country or region.</li>
+<li>If you installed the app after tapping an Apple Search Ads advertisement, the campaign numbers Apple provides (these identify the campaign, not you).</li>
+</ul>
+<p>What it never contains: your child's name, birth date, age or gender, any height or centimetre value, photos or file paths, or any text you type.</p>
+<p>Random ID: to tell visits apart, PostHog keeps a randomly generated identifier in the app's storage on your phone. It is not an advertising ID, not a cookie, and not linked to your name, e-mail address or any account (the app has no accounts). It stays on your phone until you delete the app.</p>
+<p>IP address: our PostHog project is set to discard IP addresses, so your IP address is not stored and is not used to work out your location.</p>
+<p>How long we keep it: usage events are kept for up to one year and then deleted.</p>
+<p>We use this only to understand how the app is used and to improve it. We do not use it for advertising, we do not sell it, and we do not share it with anyone other than PostHog acting on our behalf. Because the identifier is random and not linked to you, we cannot look up data for a particular person; deleting the app removes the identifier from your phone. If you want to ask about or object to this processing, contact us at the address below; turning analytics off in Settings stops all sending immediately.</p>
+<p>You can change your choice at any time in Settings ("Help improve Height Count"). Turning it off stops all sending. The legal basis is your consent, which you can withdraw whenever you like.</p>
+<p>The app has no accounts, no sign-in and no advertising. It does not track you across other companies' apps and websites and does not use your device's advertising identifier.</p>
 <h2>What the app stores on your phone</h2>
 <ul>
 <li>Photos you take or choose for a measurement.</li>
@@ -41,7 +54,7 @@
 <h2>Purchases</h2>
 <p>The app offers a 14-day free trial that starts with your first measurement. After that, you can unlock Height Count Pro with a 3-month or yearly subscription (both renew automatically until canceled) or a one-time lifetime purchase. Purchases and subscriptions are processed entirely by the App Store or Google Play. We do not see or store your payment details. The app asks the store whether you own the purchase or an active subscription so it can unlock itself.</p>
 <h2>Children</h2>
-<p>Height Count is meant for parents and guardians. It is not directed at children and children are not expected to use it. Information about a child (name, photo, height) is entered by the parent and stays on the parent's phone.</p>
+<p>Height Count is meant for parents and guardians. It is not directed at children and children are not expected to use it. Information about a child (name, birth date, photo, height) is entered by the parent and stays on the parent's phone; it is never included in usage events.</p>
 <h2>Not a medical device</h2>
 <p>Heights shown by the app are approximate estimates for your own records. The app is not a medical device and does not give medical advice. If you have concerns about your child's health or growth, please consult a doctor.</p>
 <h2>Changes</h2>
